@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Travel OS">
+  <rect width="64" height="64" rx="16" fill="#174E43" />
+  <path d="M32 9 37.8 26.2 55 32 37.8 37.8 32 55 26.2 37.8 9 32 26.2 26.2Z" fill="#D9EF9B" />
+  <circle cx="32" cy="32" r="3.8" fill="#174E43" />
+</svg>
