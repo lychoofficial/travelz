@@ -184,13 +184,9 @@ export function Concierge() {
         )}
       >
         <header className="flex items-center gap-3 bg-deep px-5 py-4 text-cream">
-          <LogoMark className="size-10" />
+          <LogoMark src="/lycho-mark.png" className="size-10" />
           <div className="min-w-0 flex-1">
             <p className="truncate text-[15px] font-semibold tracking-tight">Travel OS Concierge</p>
-            <p className="mt-0.5 flex items-center gap-1.5 text-[11.5px] text-cream/60">
-              <span aria-hidden="true" className="size-1.5 rounded-full bg-lime" />
-              Guided trip planning · replies in moments
-            </p>
           </div>
           <button
             type="button"
