@@ -4,7 +4,7 @@ import { cookies } from 'next/headers'
 
 import { isBackendConfigured } from '@/lib/api/client'
 
-export const ADMIN_SESSION_COOKIE = 'travelos_admin_session'
+export const ADMIN_SESSION_COOKIE = 'travelz_admin_session'
 
 export type AdminSession = {
   token: string

@@ -36,7 +36,7 @@ export function DataTable({
   searchPlaceholder = 'Search…',
   pageSize = 8,
   emptyTitle = 'Nothing to show yet',
-  emptyDescription = 'Records will appear here once they exist in the Travel OS database.',
+  emptyDescription = 'Records will appear here once they exist in the Travelz database.',
   initialQuery = '',
 }: {
   rows: AdminRow[]

@@ -110,7 +110,7 @@ export const conversations = [
     waitingSince: '2026-12-24T09:12:00',
     messages: [
       { id: 'm1', from: 'customer' as const, text: 'Hi, we are planning a honeymoon in Bali for February. Do the Ubud pool villas have a private pool or is it shared?', at: '2026-12-24T09:04:00' },
-      { id: 'm2', from: 'ai' as const, text: 'Welcome to Travel OS! Our Bali Tropical Escape includes 3 nights in a private pool villa in Ubud. A travel designer can confirm the exact villa options and availability for your dates.', at: '2026-12-24T09:05:00' },
+      { id: 'm2', from: 'ai' as const, text: 'Welcome to Travelz! Our Bali Tropical Escape includes 3 nights in a private pool villa in Ubud. A travel designer can confirm the exact villa options and availability for your dates.', at: '2026-12-24T09:05:00' },
       { id: 'm3', from: 'customer' as const, text: 'Could we upgrade to a villa with a valley view? Budget is around ₹75,000 per person.', at: '2026-12-24T09:11:00' },
     ],
   },
@@ -197,10 +197,10 @@ export const suppliers: Supplier[] = [
 ]
 
 export const staff: StaffMember[] = [
-  { id: 'STF-01', name: 'Aarav Sharma', role: 'Sales Manager', email: 'aarav@travelos.example', openItems: 6, status: 'online' },
-  { id: 'STF-02', name: 'Riya Kapoor', role: 'Travel Designer', email: 'riya@travelos.example', openItems: 9, status: 'online' },
-  { id: 'STF-03', name: 'Meghna Das', role: 'Support Executive', email: 'meghna@travelos.example', openItems: 4, status: 'away' },
-  { id: 'STF-04', name: 'Rahul Verma', role: 'Operations', email: 'rahul@travelos.example', openItems: 7, status: 'online' },
+  { id: 'STF-01', name: 'Aarav Sharma', role: 'Sales Manager', email: 'aarav@travelz.example', openItems: 6, status: 'online' },
+  { id: 'STF-02', name: 'Riya Kapoor', role: 'Travel Designer', email: 'riya@travelz.example', openItems: 9, status: 'online' },
+  { id: 'STF-03', name: 'Meghna Das', role: 'Support Executive', email: 'meghna@travelz.example', openItems: 4, status: 'away' },
+  { id: 'STF-04', name: 'Rahul Verma', role: 'Operations', email: 'rahul@travelz.example', openItems: 7, status: 'online' },
   { id: 'STF-05', name: 'Lycho Admin', role: 'Administrator', email: 'admin@lychosolutions.example', openItems: 0, status: 'offline' },
 ]
 

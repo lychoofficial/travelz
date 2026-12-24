@@ -17,7 +17,7 @@ export default async function AdminAiAssistantPage() {
       <PageHeader
         source={source}
         title="AI Assistant"
-        description="Tune how the Travel OS Concierge introduces itself, recommends packages and when it hands a conversation to a human designer."
+        description="Tune how the Travelz Concierge introduces itself, recommends packages and when it hands a conversation to a human designer."
       />
       <AiAssistantPanel initialSettings={aiSettings} live={live} />
     </>

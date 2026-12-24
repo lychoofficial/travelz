@@ -1,14 +1,14 @@
 export const siteConfig = {
-  name: 'Travel OS',
+  name: 'Travelz',
   legalName: 'Lycho Solutions',
   slogan: 'Your World. One Intelligent Journey.',
   description:
-    'Travel OS is an AI-powered travel agency and travel management platform by Lycho Solutions. Discover curated domestic and international holidays, get intelligent trip guidance and plan with real people.',
-  url: 'https://travelos.example.com',
+    'Travelz is an AI-powered travel agency and travel management platform by Lycho Solutions. Discover curated domestic and international holidays, get intelligent trip guidance and plan with real people.',
+  url: 'https://travelz.example.com',
   contact: {
     phone: '1234567890',
     phoneHref: 'tel:1234567890',
-    email: 'yourcompany@travelos.in',
+    email: 'yourcompany@travelz.in',
     whatsapp: '911234567890',
     hours: 'Mon – Sat, 9:30 AM – 7:00 PM IST',
     address: 'Lycho Solutions',

@@ -43,7 +43,7 @@ export function Hero() {
           style={{ animationDelay: '240ms' }}
         >
           Discover extraordinary destinations and thoughtfully curated holidays. From relaxing escapes to
-          unforgettable adventures, Travel OS makes every journey easier.
+          unforgettable adventures, Travelz makes every journey easier.
         </p>
 
         <div

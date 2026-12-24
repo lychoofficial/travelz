@@ -60,7 +60,7 @@ export function ContactForm({ defaultSubject = '' }: { defaultSubject?: string }
         </span>
         <h3 className="mt-5 font-serif text-2xl text-deep">Message sent</h3>
         <p className="mt-2 max-w-md text-sm leading-relaxed text-muted-foreground">
-          Thank you for writing to Travel OS. A member of the team will reply within one working day, Monday to
+          Thank you for writing to Travelz. A member of the team will reply within one working day, Monday to
           Saturday.
         </p>
         <button
@@ -152,7 +152,7 @@ export function ContactForm({ defaultSubject = '' }: { defaultSubject?: string }
           <AlertCircle className="mt-0.5 size-4 shrink-0 text-[#7a5d0a]" aria-hidden="true" />
           <p>
             <span className="font-semibold text-[#4a3a08]">Demo mode — not sent.</span> Your message passed
-            validation, but the Travel OS API is not connected so nothing was transmitted. Call or WhatsApp us
+            validation, but the Travelz API is not connected so nothing was transmitted. Call or WhatsApp us
             using the details on this page, or connect the backend to enable this form.
           </p>
         </div>

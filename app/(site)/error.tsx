@@ -21,7 +21,7 @@ export default function SiteError({ error, reset }: { error: Error; reset: () =>
       <p className="mt-5 flex max-w-xl items-start gap-3 text-[15px] leading-relaxed text-muted-foreground">
         <AlertCircle className="mt-1 size-5 shrink-0 text-forest" aria-hidden="true" />
         <span>
-          The Travel OS API may be temporarily unreachable. Nothing was changed or booked. Try again, or
+          The Travelz API may be temporarily unreachable. Nothing was changed or booked. Try again, or
           browse packages that are already published.
         </span>
       </p>

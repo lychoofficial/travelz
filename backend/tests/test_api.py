@@ -4,7 +4,7 @@ account isolation, AI chat and admin protection."""
 import pytest
 from fastapi.testclient import TestClient
 
-ADMIN = {"email": "admin@travelos.example", "password": "Admin@12345"}
+ADMIN = {"email": "admin@travelz.example", "password": "Admin@12345"}
 CUSTOMER = {"email": "ananya.mehta@example.com", "password": "Demo@12345"}
 
 

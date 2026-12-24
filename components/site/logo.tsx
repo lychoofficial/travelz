@@ -31,7 +31,7 @@ export function Logo({ tone = 'onLight', className, href = '/', compact = false,
   return (
     <Link
       href={href}
-      aria-label="Travel OS — home"
+      aria-label="Travelz — home"
       className={cn('group inline-flex items-center gap-2.5 rounded-xl', className)}
     >
       <LogoMark src={markSrc} className="size-10 transition-transform duration-500 group-hover:scale-105" />
@@ -42,7 +42,7 @@ export function Logo({ tone = 'onLight', className, href = '/', compact = false,
             onDark ? 'text-cream' : 'text-deep',
           )}
         >
-          Travel OS
+          Travelz
         </span>
       )}
     </Link>

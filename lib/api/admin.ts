@@ -204,9 +204,9 @@ export type AdminSettings = {
 
 const demoSettings: AdminSettings = {
   organisation: {
-    brand: 'Travel OS',
+    brand: 'Travelz',
     legal: 'Lycho Solutions',
-    email: 'hello@travelos.example',
+    email: 'hello@travelz.example',
     phone: '+91 90000 12345',
     currency: 'INR',
     gstin: '',
@@ -241,8 +241,8 @@ export type AdminAiSettings = {
 
 const demoAiSettings: AdminAiSettings = {
   systemPrompt:
-    'You are the Travel OS Concierge. Help travellers explore destinations, travel styles and budgets using only the packages in the Travel OS catalogue. Never confirm availability or promise a price. Recommend at most three packages per reply and offer a handover to a human designer whenever a question needs judgement.',
-  greeting: 'Hello! Welcome to Travel OS. Where would you love to travel next?',
+    'You are the Travelz Concierge. Help travellers explore destinations, travel styles and budgets using only the packages in the Travelz catalogue. Never confirm availability or promise a price. Recommend at most three packages per reply and offer a handover to a human designer whenever a question needs judgement.',
+  greeting: 'Hello! Welcome to Travelz. Where would you love to travel next?',
   handoverOnNegative: true,
   offerWhatsapp: true,
   recommendPackages: true,

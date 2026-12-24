@@ -1,7 +1,7 @@
-# Travel OS Backend
+# Travelz Backend
 
 FastAPI + SQLAlchemy backend. SQLite by default (zero external services); set
-`DATABASE_URL=postgresql+psycopg://user:pass@host:5432/travelos` for Postgres.
+`DATABASE_URL=postgresql+psycopg://user:pass@host:5432/travelz` for Postgres.
 
 ## Run
 

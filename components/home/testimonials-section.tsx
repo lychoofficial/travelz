@@ -33,7 +33,7 @@ export function TestimonialsSection({ testimonials }: { testimonials: Testimonia
             </div>
 
             <h2 id="testimonials-heading" className="sr-only">
-              What travellers say about Travel OS
+              What travellers say about Travelz
             </h2>
 
             <div aria-live="polite" className="min-h-[13rem] sm:min-h-[11rem]">

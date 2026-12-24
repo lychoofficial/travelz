@@ -8,11 +8,11 @@ import { siteConfig, whatsappLink } from '@/lib/site'
 export const metadata: Metadata = {
   title: 'Contact',
   description:
-    'Talk to a Travel OS designer about your next trip. Call, WhatsApp or email us — or send a message and we will reply within one working day.',
+    'Talk to a Travelz designer about your next trip. Call, WhatsApp or email us — or send a message and we will reply within one working day.',
 }
 
 export default function ContactPage() {
-  const whatsapp = whatsappLink('Hi Travel OS, I would like help planning a trip.')
+  const whatsapp = whatsappLink('Hi Travelz, I would like help planning a trip.')
 
   return (
     <>
@@ -20,7 +20,7 @@ export default function ContactPage() {
         <div className="shell relative z-10">
           <p className="eyebrow text-lime">
             <span aria-hidden="true" className="h-px w-8 bg-lime/50" />
-            Contact Travel OS
+            Contact Travelz
           </p>
           <div className="mt-5 flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
             <h1 className="display max-w-[16ch] text-[clamp(2.6rem,5.8vw,4.5rem)] text-cream">

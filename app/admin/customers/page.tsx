@@ -31,7 +31,7 @@ export default async function AdminCustomersPage() {
       pageSize={6}
       actions={
         <ExportCsvButton
-          filename="travelos-customers.csv"
+          filename="travelz-customers.csv"
           rows={customers.map((customer) => ({
             id: customer.id,
             name: customer.name,

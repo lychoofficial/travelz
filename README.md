@@ -1,4 +1,4 @@
-# Travel OS — Your World. One Intelligent Journey.
+# Travelz — Your World. One Intelligent Journey.
 
 A full-stack travel agency platform by **Lycho Solutions**: a Next.js public website,
 customer portal and admin console, backed by a FastAPI + SQLAlchemy API with JWT
@@ -28,7 +28,7 @@ pip install -r requirements.txt
 uvicorn app.main:app --host 127.0.0.1 --port 8000 --reload
 ```
 
-The API creates `backend/travelos.db` and seeds demo data on first boot.
+The API creates `backend/travelz.db` and seeds demo data on first boot.
 Optional: copy `backend/.env.example` → `backend/.env` and set `JWT_SECRET`.
 
 **Frontend** (terminal 2):
@@ -45,8 +45,8 @@ site falls back to clearly-labelled demo data — it never silently pretends to 
 
 | Role | Email | Password | Used at |
 | --- | --- | --- | --- |
-| Admin | `admin@travelos.example` | `Admin@12345` | `/admin-login` |
-| Staff | `aarav@travelos.example` | `Staff@12345` | `/admin-login` |
+| Admin | `admin@travelz.example` | `Admin@12345` | `/admin-login` |
+| Staff | `aarav@travelz.example` | `Staff@12345` | `/admin-login` |
 | Customer | `ananya.mehta@example.com` | `Demo@12345` | `/login` (has seeded enquiry + booking) |
 | Customer | `priya.nair@example.com`, `suresh.iyer@example.com`, `vikram.singh@example.com`, `fatima.sheikh@example.com`, `arjun.rao@example.com`, `meera.k@example.com`, `daniel.f@example.com` | `Demo@12345` | `/login` |
 
@@ -62,7 +62,7 @@ python -m pytest tests/ -v
 
 27 tests cover auth, role enforcement (401/403), catalogue visibility, enquiry and
 contact validation, account data isolation, the AI endpoint and security headers.
-Tests run against a throwaway SQLite database — they never touch `travelos.db`.
+Tests run against a throwaway SQLite database — they never touch `travelz.db`.
 
 TypeScript check for the frontend:
 
@@ -96,7 +96,7 @@ backend/
     ratelimit.py            In-memory per-IP rate limiter for public writes
     seed.py, seed_data.py   Demo dataset ported from lib/demo
   tests/                    pytest API suite
-  travelos.db               SQLite database (gitignored, auto-created)
+  travelz.db               SQLite database (gitignored, auto-created)
 ```
 
 ### API surface (selected)
@@ -139,7 +139,7 @@ NEXT_PUBLIC_SITE_URL=http://localhost:3000
 Backend (`backend/.env`, see `.env.example`):
 
 ```bash
-DATABASE_URL=sqlite:///./travelos.db        # or postgresql+psycopg://...
+DATABASE_URL=sqlite:///./travelz.db        # or postgresql+psycopg://...
 JWT_SECRET=change-me-to-a-long-random-string
 ENV=development                             # production requires JWT_SECRET
 CORS_ORIGINS=http://localhost:3000

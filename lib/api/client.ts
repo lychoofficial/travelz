@@ -1,5 +1,5 @@
 /*
- * Thin transport layer for the Travel OS FastAPI backend.
+ * Thin transport layer for the Travelz FastAPI backend.
  * The frontend never calls FastAPI directly from the browser — every request
  * goes through this module (server components, server actions, route handlers).
  */
@@ -64,7 +64,7 @@ export async function apiRequest<T>(path: string, options: ApiRequestOptions = {
     if ((error as { digest?: string } | null)?.digest === 'DYNAMIC_SERVER_USAGE') {
       throw error
     }
-    throw new ApiError('Could not reach the Travel OS API. Check that the backend is running.', 502)
+    throw new ApiError('Could not reach the Travelz API. Check that the backend is running.', 502)
   }
 
   const contentType = response.headers.get('content-type') ?? ''
@@ -82,7 +82,7 @@ export async function apiRequest<T>(path: string, options: ApiRequestOptions = {
         ? detail
         : response.status === 401
           ? 'Your session has expired. Please sign in again.'
-          : `The Travel OS API responded with ${response.status}.`
+          : `The Travelz API responded with ${response.status}.`
     throw new ApiError(message, response.status, payload)
   }
 

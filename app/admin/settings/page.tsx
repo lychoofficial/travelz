@@ -14,7 +14,7 @@ export default async function AdminSettingsPage() {
       <PageHeader
         source={source}
         title="Settings"
-        description="Organisation details, notification preferences and booking defaults for the Travel OS admin console."
+        description="Organisation details, notification preferences and booking defaults for the Travelz admin console."
       />
       <SettingsPanel initialSettings={settings} />
     </>

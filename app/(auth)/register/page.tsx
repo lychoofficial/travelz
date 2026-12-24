@@ -9,7 +9,7 @@ import { getSession } from '@/lib/auth/session'
 export const metadata: Metadata = {
   title: 'Create an account',
   description:
-    'Create a Travel OS account to keep your enquiries, quotations and bookings in one place and plan future journeys faster.',
+    'Create a Travelz account to keep your enquiries, quotations and bookings in one place and plan future journeys faster.',
 }
 
 export default async function RegisterPage() {
@@ -21,7 +21,7 @@ export default async function RegisterPage() {
       image="/images/bali.jpg"
       imageAlt="Emerald rice terraces in Bali with palms and misty hills behind"
       quote="Tell us where you dream of going. We will handle the rest — carefully, and in writing."
-      attribution="Travel OS Customer Portal"
+      attribution="Travelz Customer Portal"
     >
       <RegisterForm backendConfigured={isBackendConfigured()} />
     </AuthShell>

@@ -5,7 +5,7 @@ import { PackagesListing } from '@/components/packages/listing-page'
 export const metadata: Metadata = {
   title: 'International Packages',
   description:
-    'Explore Travel OS international holiday packages — Dubai, Bali, Singapore and the Maldives — with visa guidance, transfers and stays included.',
+    'Explore Travelz international holiday packages — Dubai, Bali, Singapore and the Maldives — with visa guidance, transfers and stays included.',
 }
 
 export default async function InternationalPackagesPage({

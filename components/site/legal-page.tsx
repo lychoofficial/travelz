@@ -89,10 +89,10 @@ export function LegalPage({
               <p className="text-[14px] leading-relaxed text-charcoal/85">
                 Questions about this policy? Write to{' '}
                 <a
-                  href="mailto:hello@travelos.example"
+                  href="mailto:hello@travelz.example"
                   className="font-semibold text-forest underline underline-offset-4"
                 >
-                  hello@travelos.example
+                  hello@travelz.example
                 </a>{' '}
                 or use our{' '}
                 <Link href="/contact" className="font-semibold text-forest underline underline-offset-4">

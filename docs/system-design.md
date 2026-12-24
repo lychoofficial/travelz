@@ -1,8 +1,8 @@
-# System Design — Travel OS
+# System Design — Travelz
 
 ## 1. Overview
 
-Travel OS is a travel-agency platform with three user surfaces sharing one design
+Travelz is a travel-agency platform with three user surfaces sharing one design
 system and one backend API:
 
 - **Public website** — discovery, package browsing, destinations, enquiries, legal pages
@@ -53,8 +53,8 @@ only needs to accept server-to-server traffic plus CORS for the configured origi
 
 | Session | Cookie | Holder | Enforcement |
 | --- | --- | --- | --- |
-| Customer | `travelos_session` | Next.js server | httpOnly cookie → Bearer token on `/customers/*` |
-| Staff | `travelos_admin_session` | Next.js server | httpOnly cookie → Bearer token on `/admin/*` |
+| Customer | `travelz_session` | Next.js server | httpOnly cookie → Bearer token on `/customers/*` |
+| Staff | `travelz_admin_session` | Next.js server | httpOnly cookie → Bearer token on `/admin/*` |
 
 Both cookies store `{ token, name, role }` JSON. The cookie is **not** trusted for
 authorization — it only carries the JWT. The backend re-validates the JWT and role
@@ -64,7 +64,7 @@ grant access. The admin layout additionally redirects unauthenticated users to
 
 ### 2.5 SQLite-first persistence
 
-`DATABASE_URL` defaults to `sqlite:///./travelos.db`. Models use portable column
+`DATABASE_URL` defaults to `sqlite:///./travelz.db`. Models use portable column
 types (JSON columns instead of Postgres `ARRAY`) so the same code runs on both.
 Seeding is idempotent (`seed_if_empty` on startup) and ports the full demo dataset:
 9 destinations, 9 packages (7 published / 1 draft / 1 archived), enquiries,

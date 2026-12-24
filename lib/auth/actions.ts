@@ -50,7 +50,7 @@ export async function signInAction(input: { email: string; password: string }) {
     return {
       ok: false as const,
       code: 'backend_unavailable' as const,
-      message: 'Live sign-in needs the Travel OS API. You can explore the demo portal instead — no real account is created.',
+      message: 'Live sign-in needs the Travelz API. You can explore the demo portal instead — no real account is created.',
     }
   }
 
@@ -88,7 +88,7 @@ export async function registerAction(input: {
     return {
       ok: false,
       code: 'backend_unavailable',
-      message: 'Registration needs the Travel OS API. Once NEXT_PUBLIC_API_URL is connected, accounts are created on your FastAPI backend.',
+      message: 'Registration needs the Travelz API. Once NEXT_PUBLIC_API_URL is connected, accounts are created on your FastAPI backend.',
     }
   }
 
@@ -108,7 +108,7 @@ export async function registerAction(input: {
  */
 export async function enterDemoAction(): Promise<ActionResult> {
   if (isBackendConfigured()) {
-    return { ok: false, code: 'api', message: 'Demo mode is disabled because the Travel OS API is connected.' }
+    return { ok: false, code: 'api', message: 'Demo mode is disabled because the Travelz API is connected.' }
   }
   await setSessionCookie('demo')
   revalidatePath('/account')
@@ -136,7 +136,7 @@ export async function submitEnquiryAction(
     return {
       ok: false,
       code: 'backend_unavailable',
-      message: 'Your enquiry was not sent because the Travel OS API is not connected yet.',
+      message: 'Your enquiry was not sent because the Travelz API is not connected yet.',
     }
   }
 
@@ -170,7 +170,7 @@ export async function submitContactMessageAction(input: Record<string, unknown>)
     return {
       ok: false,
       code: 'backend_unavailable',
-      message: 'Your message was not sent because the Travel OS API is not connected yet.',
+      message: 'Your message was not sent because the Travelz API is not connected yet.',
     }
   }
 
@@ -198,7 +198,7 @@ export async function updateProfileAction(input: Record<string, unknown>): Promi
   }
 
   if (!isBackendConfigured() || token === 'demo') {
-    return { ok: false, code: 'backend_unavailable', message: 'Profile changes need a connected Travel OS API account.' }
+    return { ok: false, code: 'backend_unavailable', message: 'Profile changes need a connected Travelz API account.' }
   }
 
   try {

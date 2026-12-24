@@ -60,7 +60,7 @@ export function RegisterForm({ backendConfigured }: { backendConfigured: boolean
         </span>
         <h1 className="mt-5 font-serif text-3xl tracking-tight text-deep">Account created</h1>
         <p className="mt-3 text-[14px] leading-relaxed text-muted-foreground">
-          Welcome to Travel OS. Sign in with your new email and password to view your enquiries and start
+          Welcome to Travelz. Sign in with your new email and password to view your enquiries and start
           planning your first journey.
         </p>
         <Link
@@ -243,7 +243,7 @@ export function RegisterForm({ backendConfigured }: { backendConfigured: boolean
 
       {!backendConfigured && !unavailable && (
         <p className="mt-5 rounded-2xl bg-sage/70 px-4 py-3 text-[12px] leading-relaxed text-muted-foreground">
-          Demo mode: the Travel OS API is not connected yet, so registration cannot create a real account.
+          Demo mode: the Travelz API is not connected yet, so registration cannot create a real account.
           Submitting will explain this on screen.
         </p>
       )}

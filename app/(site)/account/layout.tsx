@@ -5,8 +5,8 @@ import { DataBadge } from '@/components/site/data-badge'
 import { getAccount } from '@/lib/api/account'
 
 export const metadata: Metadata = {
-  title: 'My Travel OS',
-  description: 'Your Travel OS customer portal — enquiries, bookings, payments and traveller details.',
+  title: 'My Travelz',
+  description: 'Your Travelz customer portal — enquiries, bookings, payments and traveller details.',
   robots: { index: false, follow: false },
 }
 

@@ -30,7 +30,7 @@ type Message = {
 const WELCOME: Message = {
   id: 'welcome',
   role: 'assistant',
-  content: 'Hello! Welcome to Travel OS. Where would you love to travel next?',
+  content: 'Hello! Welcome to Travelz. Where would you love to travel next?',
 }
 
 const SUGGESTIONS = [
@@ -156,7 +156,7 @@ export function Concierge() {
         onClick={() => setOpen((value) => !value)}
         aria-expanded={open}
         aria-controls="concierge-panel"
-        aria-label={open ? 'Close Travel OS Concierge' : 'Open Travel OS Concierge'}
+        aria-label={open ? 'Close Travelz Concierge' : 'Open Travelz Concierge'}
         className={cn(
           'fixed right-4 bottom-4 z-[65] inline-flex size-14 items-center justify-center rounded-full bg-forest text-cream shadow-[0_18px_40px_-12px_rgba(16,46,41,0.65)] transition-all duration-300 hover:bg-deep focus-visible:outline-cream sm:right-6 sm:bottom-6',
           open && 'pointer-events-none scale-90 opacity-0',
@@ -173,7 +173,7 @@ export function Concierge() {
         id="concierge-panel"
         role="dialog"
         aria-modal="false"
-        aria-label="Travel OS Concierge"
+        aria-label="Travelz Concierge"
         aria-hidden={!open}
         inert={!open}
         className={cn(
@@ -186,12 +186,12 @@ export function Concierge() {
         <header className="flex items-center gap-3 bg-deep px-5 py-4 text-cream">
           <LogoMark src="/lycho-mark.png" className="size-10" />
           <div className="min-w-0 flex-1">
-            <p className="truncate text-[15px] font-semibold tracking-tight">Travel OS Concierge</p>
+            <p className="truncate text-[15px] font-semibold tracking-tight">Travelz Concierge</p>
           </div>
           <button
             type="button"
             onClick={() => setOpen(false)}
-            aria-label="Close Travel OS Concierge"
+            aria-label="Close Travelz Concierge"
             className="inline-flex size-9 items-center justify-center rounded-full bg-cream/10 text-cream transition-colors hover:bg-cream/20"
           >
             <X className="size-4.5" aria-hidden="true" />
@@ -318,7 +318,7 @@ export function Concierge() {
             className="flex items-center gap-2"
           >
             <label htmlFor="concierge-input" className="sr-only">
-              Message Travel OS Concierge
+              Message Travelz Concierge
             </label>
             <input
               ref={inputRef}

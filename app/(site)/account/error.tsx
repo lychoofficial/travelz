@@ -15,7 +15,7 @@ export default function AccountError({ error, reset }: { error: Error; reset: ()
       </span>
       <h1 className="mt-5 font-serif text-3xl tracking-tight text-deep">We couldn&apos;t load your account</h1>
       <p className="mt-3 max-w-lg text-[14px] leading-relaxed text-muted-foreground">
-        The Travel OS API did not respond with your account details. This usually means the backend is
+        The Travelz API did not respond with your account details. This usually means the backend is
         temporarily unreachable or your session has expired. Nothing has been changed.
       </p>
       <div className="mt-6 flex flex-wrap gap-2.5">

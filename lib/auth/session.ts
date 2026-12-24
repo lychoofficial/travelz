@@ -4,7 +4,7 @@ import { cookies } from 'next/headers'
 
 import { isBackendConfigured } from '@/lib/api/client'
 
-export const SESSION_COOKIE = 'travelos_session'
+export const SESSION_COOKIE = 'travelz_session'
 
 export type Session =
   | { mode: 'demo'; token: null }

@@ -8,9 +8,9 @@ import { getAdminSession } from '@/lib/auth/admin-session'
 export const metadata: Metadata = {
   title: {
     default: 'Overview',
-    template: '%s · Travel OS Admin',
+    template: '%s · Travelz Admin',
   },
-  description: 'Travel OS Admin — operations console for enquiries, bookings, payments and suppliers.',
+  description: 'Travelz Admin — operations console for enquiries, bookings, payments and suppliers.',
   robots: { index: false, follow: false },
 }
 

@@ -5,7 +5,7 @@ import { PackagesListing } from '@/components/packages/listing-page'
 export const metadata: Metadata = {
   title: 'Holiday Packages',
   description:
-    'Browse every Travel OS holiday package — domestic escapes across India and international journeys to Dubai, Bali, Singapore and the Maldives. Filter by destination, budget and duration.',
+    'Browse every Travelz holiday package — domestic escapes across India and international journeys to Dubai, Bali, Singapore and the Maldives. Filter by destination, budget and duration.',
 }
 
 export default async function PackagesPage({

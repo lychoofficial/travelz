@@ -25,7 +25,7 @@ export default async function AccountBookingsPage() {
           <span aria-hidden="true" className="h-px w-6 bg-forest/40" />
           My bookings
         </p>
-        <h1 className="display mt-3 text-[clamp(2.1rem,4vw,2.8rem)] text-deep">Your journeys with Travel OS</h1>
+        <h1 className="display mt-3 text-[clamp(2.1rem,4vw,2.8rem)] text-deep">Your journeys with Travelz</h1>
         <p className="mt-2.5 max-w-xl text-[14.5px] leading-relaxed text-muted-foreground">
           Payment status, traveller details and the full status history for every booking.
         </p>

@@ -41,7 +41,7 @@ export async function adminSignInAction(input: { email: string; password: string
     return {
       ok: false as const,
       code: 'unavailable' as const,
-      message: 'Staff sign-in needs the Travel OS API. The demo console is available without one.',
+      message: 'Staff sign-in needs the Travelz API. The demo console is available without one.',
     }
   }
 

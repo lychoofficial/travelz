@@ -40,7 +40,7 @@ export function ClosingCta() {
                 Your next unforgettable journey <span className="italic text-lime">starts here.</span>
               </h2>
               <p className="mt-6 max-w-lg text-[15px] leading-relaxed text-cream/70">
-                Tell us a little about the trip you have in mind. A Travel OS designer will reply with
+                Tell us a little about the trip you have in mind. A Travelz designer will reply with
                 honest ideas, clear pricing and no pressure to book.
               </p>
 

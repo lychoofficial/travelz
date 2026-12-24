@@ -108,7 +108,7 @@ function buildDemoReply(text: string) {
   if (/^(hi|hello|hey|namaste|good (morning|evening|afternoon))/.test(query)) {
     return {
       reply:
-        'Hello! In demo mode I can only point you to sample packages from the catalogue. Tell me a destination, a travel style such as family or honeymoon, or a budget — or hand this chat to a Travel OS designer on WhatsApp.',
+        'Hello! In demo mode I can only point you to sample packages from the catalogue. Tell me a destination, a travel style such as family or honeymoon, or a budget — or hand this chat to a Travelz designer on WhatsApp.',
       slugs: [] as string[],
     }
   }
@@ -143,7 +143,7 @@ export async function POST(request: Request) {
   if (isBackendConfigured()) {
     try {
       const store = await cookies()
-      const conversationId = store.get('travelos_conversation_id')?.value ?? null
+      const conversationId = store.get('travelz_conversation_id')?.value ?? null
 
       const upstream = await fetch(`${API_BASE_URL}/ai/chat`, {
         method: 'POST',
@@ -172,7 +172,7 @@ export async function POST(request: Request) {
       }
 
       if (typeof payload.conversation_id === 'string' && payload.conversation_id) {
-        store.set('travelos_conversation_id', payload.conversation_id, {
+        store.set('travelz_conversation_id', payload.conversation_id, {
           httpOnly: true,
           sameSite: 'lax',
           secure: process.env.NODE_ENV === 'production',

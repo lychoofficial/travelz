@@ -57,7 +57,7 @@ export default async function AdminReportsPage() {
         description="Revenue, conversion and destination performance for the last eight months."
         actions={
           <ExportCsvButton
-            filename="travelos-monthly-report.csv"
+            filename="travelz-monthly-report.csv"
             label="Export monthly CSV"
             rows={monthly.map((row) => ({
               month: row.month,

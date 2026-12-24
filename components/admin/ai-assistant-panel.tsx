@@ -163,7 +163,7 @@ export function AiAssistantPanel({
           </div>
           <p className="mt-3 text-[13px] leading-relaxed text-charcoal/85">
             {live
-              ? 'The Concierge is connected to the Travel OS API. Concierge messages are forwarded from /api/concierge to the FastAPI /ai/chat endpoint.'
+              ? 'The Concierge is connected to the Travelz API. Concierge messages are forwarded from /api/concierge to the FastAPI /ai/chat endpoint.'
               : 'NEXT_PUBLIC_API_URL is not set or no staff session is active. The Concierge runs in demo mode: replies are matched from sample package data and clearly labelled — no AI model is called.'}
           </p>
 

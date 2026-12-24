@@ -88,7 +88,7 @@ export function AccountNav({ name, email, isDemo }: { name: string; email: strin
           <p className="text-[11px] leading-relaxed text-muted-foreground">
             {isDemo
               ? 'Demo session — sign out to return to the public website.'
-              : 'Signed in to your Travel OS account.'}
+              : 'Signed in to your Travelz account.'}
           </p>
           <button
             type="button"

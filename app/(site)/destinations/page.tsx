@@ -5,7 +5,7 @@ import { ArrowUpRight, CalendarDays, Clock3, MapPin } from 'lucide-react'
 
 import { DataBadge } from '@/components/site/data-badge'
 import { Reveal } from '@/components/site/reveal'
-import { getDestinations } from '@/lib/api/travel-os'
+import { getDestinations } from '@/lib/api/travelz'
 import { formatINR } from '@/lib/format'
 import { cn } from '@/lib/utils'
 import type { Destination } from '@/lib/types'
@@ -13,7 +13,7 @@ import type { Destination } from '@/lib/types'
 export const metadata: Metadata = {
   title: 'Destinations',
   description:
-    'Explore the destinations Travel OS curates — Kerala, Kashmir, Rajasthan, Goa and Ooty in India, plus the Maldives, Dubai, Bali and Singapore internationally.',
+    'Explore the destinations Travelz curates — Kerala, Kashmir, Rajasthan, Goa and Ooty in India, plus the Maldives, Dubai, Bali and Singapore internationally.',
 }
 
 function DestinationRow({ destination, index }: { destination: Destination; index: number }) {

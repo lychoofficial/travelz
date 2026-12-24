@@ -106,7 +106,7 @@ export function EnquiryForm({
         </span>
         <h3 className="mt-5 font-serif text-2xl text-[#4a3a08]">Enquiry not sent — demo mode</h3>
         <p className="mt-2 text-sm leading-relaxed text-[#6d5a24]">
-          Your details passed validation, but the Travel OS API is not connected yet, so nothing was transmitted
+          Your details passed validation, but the Travelz API is not connected yet, so nothing was transmitted
           or stored. Once <code className="rounded bg-white/60 px-1 py-0.5 text-[12px]">NEXT_PUBLIC_API_URL</code>{' '}
           points to your FastAPI backend, this form submits real enquiries.
         </p>
@@ -133,7 +133,7 @@ export function EnquiryForm({
         <h3 className="mt-5 font-serif text-2xl text-deep">Enquiry received</h3>
         <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
           Thank you{packageName ? ` — your enquiry about ${packageName} is in` : ''}. Your reference is{' '}
-          <span className="font-semibold text-forest">{result.reference}</span>. A Travel OS designer will reply
+          <span className="font-semibold text-forest">{result.reference}</span>. A Travelz designer will reply
           within one working day. Your trip is not booked until availability and payment are confirmed.
         </p>
         <button

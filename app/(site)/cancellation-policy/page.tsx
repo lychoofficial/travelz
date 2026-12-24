@@ -5,7 +5,7 @@ import { LegalPage, type LegalSection } from '@/components/site/legal-page'
 export const metadata: Metadata = {
   title: 'Cancellation Policy',
   description:
-    'How cancellations, amendments and refunds work for Travel OS holiday packages booked through Lycho Solutions.',
+    'How cancellations, amendments and refunds work for Travelz holiday packages booked through Lycho Solutions.',
 }
 
 const sections: LegalSection[] = [
@@ -31,7 +31,7 @@ const sections: LegalSection[] = [
     id: 'how-to-cancel',
     heading: 'How to cancel',
     paragraphs: [
-      'Send a written cancellation request from the email address used for your booking to hello@travelos.example, or ask your travel designer to record the request. The time of receipt of that written request determines which refund window applies.',
+      'Send a written cancellation request from the email address used for your booking to hello@travelz.example, or ask your travel designer to record the request. The time of receipt of that written request determines which refund window applies.',
       'We will acknowledge the cancellation within one working day and share a cancellation statement showing any supplier charges deducted.',
     ],
   },

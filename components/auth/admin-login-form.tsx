@@ -57,7 +57,7 @@ export function AdminLoginForm({ backendConfigured }: { backendConfigured: boole
             Demo console
           </p>
           <p className="mt-2 text-[13px] leading-relaxed text-[#6d5a24]">
-            The Travel OS API is not connected, so staff sign-in is unavailable. You can still open the
+            The Travelz API is not connected, so staff sign-in is unavailable. You can still open the
             demo admin console — its data is sample content and changes are not saved.
           </p>
           <a
@@ -76,7 +76,7 @@ export function AdminLoginForm({ backendConfigured }: { backendConfigured: boole
               id="admin-email"
               type="email"
               autoComplete="email"
-              placeholder="you@travelos.example"
+              placeholder="you@travelz.example"
               className={inputClass}
               aria-invalid={Boolean(errors.email)}
               aria-describedby={describedBy('admin-email', errors.email?.message)}

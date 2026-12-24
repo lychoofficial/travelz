@@ -19,7 +19,7 @@ const features = [
   {
     icon: Sparkles,
     title: 'Intelligent travel assistance',
-    description: 'The Travel OS Concierge helps you narrow options before a designer steps in.',
+    description: 'The Travelz Concierge helps you narrow options before a designer steps in.',
   },
   {
     icon: Receipt,
@@ -43,7 +43,7 @@ const features = [
   },
 ]
 
-export function WhyTravelOS() {
+export function WhyTravelz() {
   return (
     <section className="py-24 lg:py-32" aria-labelledby="why-heading">
       <div className="shell grid items-center gap-14 lg:grid-cols-[0.92fr_1.08fr] lg:gap-20">
@@ -77,7 +77,7 @@ export function WhyTravelOS() {
           <Reveal>
             <p className="eyebrow text-forest">
               <span aria-hidden="true" className="h-px w-8 bg-forest/40" />
-              Why Travel OS
+              Why Travelz
             </p>
             <h2
               id="why-heading"
@@ -88,7 +88,7 @@ export function WhyTravelOS() {
               <span className="italic text-forest">A better way to travel.</span>
             </h2>
             <p className="mt-6 max-w-xl text-[15px] leading-relaxed text-muted-foreground">
-              We built Travel OS so planning a trip feels less like research and more like anticipation.
+              We built Travelz so planning a trip feels less like research and more like anticipation.
               Intelligent tools handle the groundwork; experienced designers make the judgement calls.
             </p>
           </Reveal>

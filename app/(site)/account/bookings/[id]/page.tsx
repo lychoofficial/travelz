@@ -279,7 +279,7 @@ export default async function BookingDetailPage({ params }: PageProps) {
             </p>
             <div className="mt-5 flex flex-col gap-2.5">
               <a
-                href={whatsappLink(`Hi Travel OS, I have a question about booking ${booking.id}.`)}
+                href={whatsappLink(`Hi Travelz, I have a question about booking ${booking.id}.`)}
                 target="_blank"
                 rel="noreferrer noopener"
                 className="inline-flex h-11 items-center justify-center rounded-full bg-lime px-5 text-[13.5px] font-semibold text-deep transition-colors hover:bg-lime/85"

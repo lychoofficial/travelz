@@ -94,7 +94,7 @@ export function AdminShell({
             <LayoutDashboard className="size-4" aria-hidden="true" />
           </span>
           <div>
-            <p className="font-serif text-[15px] leading-none tracking-tight text-deep">Travel OS</p>
+            <p className="font-serif text-[15px] leading-none tracking-tight text-deep">Travelz</p>
             <p className="mt-1 text-[9px] font-semibold tracking-[0.2em] text-muted-foreground uppercase">
               Admin console
             </p>
@@ -174,7 +174,7 @@ export function AdminShell({
           <span className="flex size-7 items-center justify-center rounded-lg bg-forest text-cream">
             <LayoutDashboard className="size-3.5" aria-hidden="true" />
           </span>
-          <span className="font-serif text-[15px] tracking-tight text-deep">Travel OS Admin</span>
+          <span className="font-serif text-[15px] tracking-tight text-deep">Travelz Admin</span>
         </div>
         <div className="flex items-center gap-2">
           <DataBadge source={live ? 'live' : 'demo'} label={live ? 'Live data' : 'Demo data'} />

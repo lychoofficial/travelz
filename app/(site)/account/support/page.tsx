@@ -60,7 +60,7 @@ export default function AccountSupportPage() {
         </a>
 
         <a
-          href={whatsappLink('Hi Travel OS, I need help with my booking.')}
+          href={whatsappLink('Hi Travelz, I need help with my booking.')}
           target="_blank"
           rel="noreferrer noopener"
           className="group rounded-[24px] border border-border bg-card p-6 transition-colors hover:border-forest/40"

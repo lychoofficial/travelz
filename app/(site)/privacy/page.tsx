@@ -5,7 +5,7 @@ import { LegalPage, type LegalSection } from '@/components/site/legal-page'
 export const metadata: Metadata = {
   title: 'Privacy Policy',
   description:
-    'How Travel OS by Lycho Solutions collects, uses and protects the personal information you share while planning a trip.',
+    'How Travelz by Lycho Solutions collects, uses and protects the personal information you share while planning a trip.',
 }
 
 const sections: LegalSection[] = [
@@ -13,7 +13,7 @@ const sections: LegalSection[] = [
     id: 'overview',
     heading: 'Overview',
     paragraphs: [
-      'Travel OS is a product of Lycho Solutions. This policy explains what information we collect when you browse our website, use the Travel OS Concierge, submit an enquiry or create a customer account — and how that information is used.',
+      'Travelz is a product of Lycho Solutions. This policy explains what information we collect when you browse our website, use the Travelz Concierge, submit an enquiry or create a customer account — and how that information is used.',
       'We collect only what we need to plan and deliver your trip. We do not sell personal information to anyone.',
     ],
   },
@@ -42,9 +42,9 @@ const sections: LegalSection[] = [
   },
   {
     id: 'concierge',
-    heading: 'Travel OS Concierge',
+    heading: 'Travelz Concierge',
     paragraphs: [
-      'Messages you send to the Travel OS Concierge are processed to generate a response and may be reviewed by a travel designer when your conversation is handed over for human assistance.',
+      'Messages you send to the Travelz Concierge are processed to generate a response and may be reviewed by a travel designer when your conversation is handed over for human assistance.',
       'When the Concierge is running in demo mode on this website, your messages are matched against the sample package catalogue and are not used for any other purpose. Do not share sensitive personal information such as passport or payment details in any chat.',
     ],
   },
@@ -79,14 +79,14 @@ const sections: LegalSection[] = [
     id: 'security',
     heading: 'Security',
     paragraphs: [
-      'We use industry-standard safeguards including encrypted connections, hashed passwords, role-based access for staff and audit logging of access to customer records. No system is completely secure, so please use a unique password for your Travel OS account.',
+      'We use industry-standard safeguards including encrypted connections, hashed passwords, role-based access for staff and audit logging of access to customer records. No system is completely secure, so please use a unique password for your Travelz account.',
     ],
   },
   {
     id: 'contact',
     heading: 'Contact us about privacy',
     paragraphs: [
-      'Lycho Solutions is the data controller for Travel OS. Write to hello@travelos.example with the subject “Privacy request” and we will respond within 30 days.',
+      'Lycho Solutions is the data controller for Travelz. Write to hello@travelz.example with the subject “Privacy request” and we will respond within 30 days.',
     ],
   },
 ]

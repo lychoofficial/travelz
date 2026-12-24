@@ -33,7 +33,7 @@ export function AuthShell({
         <div className="relative z-10 flex items-center gap-2.5 p-10">
           <LogoMark className="size-10" />
           <div>
-            <p className="font-serif text-[1.35rem] leading-none tracking-tight">Travel OS</p>
+            <p className="font-serif text-[1.35rem] leading-none tracking-tight">Travelz</p>
             <p className="mt-1 text-[8.5px] font-semibold tracking-[0.22em] text-cream/55 uppercase">
               By Lycho Solutions
             </p>
@@ -59,7 +59,7 @@ export function AuthShell({
           </Link>
           <div className="flex items-center gap-2 lg:hidden">
             <LogoMark className="size-8" />
-            <span className="font-serif text-lg tracking-tight text-deep">Travel OS</span>
+            <span className="font-serif text-lg tracking-tight text-deep">Travelz</span>
           </div>
         </div>
 
@@ -68,7 +68,7 @@ export function AuthShell({
         </div>
 
         <p className="px-5 pb-6 text-center text-[11.5px] text-muted-foreground sm:px-10">
-          © 2026 Travel OS · A product by Lycho Solutions
+          © 2026 Travelz · A product by Lycho Solutions
         </p>
       </div>
     </div>

@@ -9,7 +9,7 @@ from .database import Base, engine
 from .routers import account, admin, ai, auth, catalog, enquiries
 
 logging.basicConfig(level=logging.INFO)
-logger = logging.getLogger("travelos")
+logger = logging.getLogger("travelz")
 
 if not settings.jwt_secret:
     if settings.is_production:
@@ -18,9 +18,9 @@ if not settings.jwt_secret:
     settings.jwt_secret = "dev-only-insecure-secret-do-not-use-in-production"
 
 app = FastAPI(
-    title="Travel OS API",
+    title="Travelz API",
     version="1.0.0",
-    description="Backend for the Travel OS public site, customer portal and admin console.",
+    description="Backend for the Travelz public site, customer portal and admin console.",
 )
 
 class SecurityHeadersMiddleware(BaseHTTPMiddleware):
@@ -62,4 +62,4 @@ def on_startup():
 
 @app.get("/health")
 def health():
-    return {"status": "ok", "service": "travel-os-api"}
+    return {"status": "ok", "service": "travelz-api"}

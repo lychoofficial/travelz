@@ -5,7 +5,7 @@ import { LegalPage, type LegalSection } from '@/components/site/legal-page'
 export const metadata: Metadata = {
   title: 'Terms & Conditions',
   description:
-    'The terms that govern the use of the Travel OS website, the Travel OS Concierge and the travel services provided by Lycho Solutions.',
+    'The terms that govern the use of the Travelz website, the Travelz Concierge and the travel services provided by Lycho Solutions.',
 }
 
 const sections: LegalSection[] = [
@@ -13,14 +13,14 @@ const sections: LegalSection[] = [
     id: 'agreement',
     heading: '1. Agreement',
     paragraphs: [
-      'These Terms & Conditions govern your use of the Travel OS website and services, operated by Lycho Solutions (“Travel OS”, “we”, “us”). By browsing the website, submitting an enquiry or creating an account you accept these terms.',
+      'These Terms & Conditions govern your use of the Travelz website and services, operated by Lycho Solutions (“Travelz”, “we”, “us”). By browsing the website, submitting an enquiry or creating an account you accept these terms.',
     ],
   },
   {
     id: 'enquiries',
     heading: '2. Enquiries are not bookings',
     paragraphs: [
-      'Submitting an enquiry — through a package page, the contact form or the Travel OS Concierge — does not create a booking and does not require payment. A trip is only booked once we confirm availability, share a written quotation, receive the agreed payment and issue a booking confirmation.',
+      'Submitting an enquiry — through a package page, the contact form or the Travelz Concierge — does not create a booking and does not require payment. A trip is only booked once we confirm availability, share a written quotation, receive the agreed payment and issue a booking confirmation.',
       'Prices shown on package pages are indicative starting prices per person on twin sharing unless stated otherwise. The price for your specific dates, room type and traveller mix is confirmed in your written quotation.',
     ],
   },
@@ -53,7 +53,7 @@ const sections: LegalSection[] = [
   },
   {
     id: 'concierge',
-    heading: '6. Travel OS Concierge',
+    heading: '6. Travelz Concierge',
     paragraphs: [
       'The Concierge is a planning aid. It may make mistakes, may not have access to live availability or pricing, and does not provide legally binding quotations. Always rely on the written confirmation from your travel designer before making payments or booking flights.',
       'When the Concierge runs in demo mode, responses are generated from sample data and labelled as such.',
@@ -63,7 +63,7 @@ const sections: LegalSection[] = [
     id: 'liability',
     heading: '7. Liability',
     paragraphs: [
-      'Travel OS acts as an agent for hotels, transport providers, destination management companies, airlines and activity operators. We select suppliers carefully, but we are not liable for loss, injury or damage caused by circumstances beyond our reasonable control, including weather, strikes, civil unrest or failures of third-party providers.',
+      'Travelz acts as an agent for hotels, transport providers, destination management companies, airlines and activity operators. We select suppliers carefully, but we are not liable for loss, injury or damage caused by circumstances beyond our reasonable control, including weather, strikes, civil unrest or failures of third-party providers.',
       'Our total liability for any claim arising from a confirmed booking is limited to the amount of the package cost paid to us for that booking.',
     ],
   },
@@ -71,7 +71,7 @@ const sections: LegalSection[] = [
     id: 'ip',
     heading: '8. Intellectual property',
     paragraphs: [
-      'The Travel OS name, logo, website design, written itineraries and original illustrations belong to Lycho Solutions. You may not copy or reproduce them for commercial use without written permission. Destination photography is used for editorial illustration of sample packages.',
+      'The Travelz name, logo, website design, written itineraries and original illustrations belong to Lycho Solutions. You may not copy or reproduce them for commercial use without written permission. Destination photography is used for editorial illustration of sample packages.',
     ],
   },
   {

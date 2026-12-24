@@ -5,8 +5,8 @@ class Settings(BaseSettings):
     model_config = SettingsConfigDict(env_file=".env", extra="ignore")
 
     # SQLite by default so the backend runs with zero external services.
-    # Set DATABASE_URL=postgresql+psycopg://user:pass@host:5432/travelos for Postgres.
-    database_url: str = "sqlite:///./travelos.db"
+    # Set DATABASE_URL=postgresql+psycopg://user:pass@host:5432/travelz for Postgres.
+    database_url: str = "sqlite:///./travelz.db"
     jwt_secret: str = ""
     env: str = "development"
     cors_origins: str = "http://localhost:3000"

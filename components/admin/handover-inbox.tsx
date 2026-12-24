@@ -249,7 +249,7 @@ export function HandoverInbox({ initialConversations }: { initialConversations: 
                         {message.from === 'staff'
                           ? active.assignedTo ?? 'Staff'
                           : message.from === 'ai'
-                            ? 'Travel OS Concierge'
+                            ? 'Travelz Concierge'
                             : active.customerName}
                       </p>
                       <p
@@ -315,7 +315,7 @@ export function HandoverInbox({ initialConversations }: { initialConversations: 
             <div className="flex flex-1 flex-col items-center justify-center px-6 py-16 text-center">
               <p className="font-serif text-2xl text-deep">Select a conversation</p>
               <p className="mt-2 max-w-sm text-[13px] leading-relaxed text-muted-foreground">
-                Conversations escalated from the Travel OS Concierge appear here with their full history.
+                Conversations escalated from the Travelz Concierge appear here with their full history.
               </p>
             </div>
           )}

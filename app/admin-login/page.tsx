@@ -8,7 +8,7 @@ import { getAdminSession } from '@/lib/auth/admin-session'
 
 export const metadata: Metadata = {
   title: 'Admin sign in',
-  description: 'Staff sign-in for the Travel OS admin console.',
+  description: 'Staff sign-in for the Travelz admin console.',
   robots: { index: false, follow: false },
 }
 
@@ -22,7 +22,7 @@ export default async function AdminLoginPage() {
       image="/images/kashmir.jpg"
       imageAlt="A shikara on Dal Lake with the Himalayas behind it"
       quote="The console where enquiries become journeys — every booking, payment and handover in one place."
-      attribution="Travel OS Admin Console"
+      attribution="Travelz Admin Console"
     >
       <AdminLoginForm backendConfigured={isBackendConfigured()} />
     </AuthShell>

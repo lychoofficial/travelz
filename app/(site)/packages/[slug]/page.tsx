@@ -21,7 +21,7 @@ import { PackageGallery } from '@/components/packages/package-gallery'
 import { DataBadge } from '@/components/site/data-badge'
 import { EnquiryForm } from '@/components/site/enquiry-form'
 import { PackageCard } from '@/components/site/package-card'
-import { getPackage, getPackages } from '@/lib/api/travel-os'
+import { getPackage, getPackages } from '@/lib/api/travelz'
 import { durationLabel, formatINR } from '@/lib/format'
 
 type PageProps = { params: Promise<{ slug: string }> }

@@ -42,7 +42,7 @@ export default async function AdminPaymentsPage() {
       pageSize={6}
       actions={
         <ExportCsvButton
-          filename="travelos-payments.csv"
+          filename="travelz-payments.csv"
           rows={rows.map((row) => ({
             payment_id: row.id,
             booking_id: row.bookingId,

@@ -1,4 +1,4 @@
-# System Architecture — Travel OS
+# System Architecture — Travelz
 
 ## 1. Component diagram
 
@@ -13,7 +13,7 @@
 ┌──────────────────────────────────────────┐   ┌───────────────────────────┐
 │         Next.js 16 server (app/)          │   │   /api/concierge route    │
 │                                          │   │   (thin proxy, no domain  │
-│  RSC pages ──► lib/api/travel-os.ts       │   │    logic, no secrets)     │
+│  RSC pages ──► lib/api/travelz.ts       │   │    logic, no secrets)     │
 │  mutations ─► lib/auth/actions.ts         │   └─────────────┬─────────────┘
 │            └ lib/auth/admin-actions.ts   │                 │
 │  session   ─► lib/auth/session.ts         │                 │ Bearer JWT
@@ -33,7 +33,7 @@
                                                └───────────┬───────────────┘
                                                            │
                                               ┌────────────▼────────────┐
-                                              │  travelos.db (SQLite)   │
+                                              │  travelz.db (SQLite)   │
                                               │  or Postgres via        │
                                               │  DATABASE_URL           │
                                               └─────────────────────────┘
@@ -67,7 +67,7 @@ Storage: SQLite file by default; swap DATABASE_URL for Postgres — no code chan
   props (`initial*` pattern with local optimistic state).
 - **`lib/api/client.ts`** — single typed `apiRequest` wrapper: base URL from
   `NEXT_PUBLIC_API_URL`, JSON handling, `ApiError` normalization, Bearer injection.
-- **`lib/api/travel-os.ts`, `account.ts`, `admin.ts`** — domain fetchers returning
+- **`lib/api/travelz.ts`, `account.ts`, `admin.ts`** — domain fetchers returning
   `{ data, source: 'live' | 'demo' }` so pages can badge the data origin.
 - **`lib/auth/`** — session cookies + server actions. Zod validation happens twice
   (client UX + server enforcement).

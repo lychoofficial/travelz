@@ -130,7 +130,7 @@ export default async function AccountOverviewPage() {
                     <ArrowRight className="size-4 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
                   </Link>
                   <a
-                    href={whatsappLink(`Hi Travel OS, I have a question about booking ${nextTrip.id}.`)}
+                    href={whatsappLink(`Hi Travelz, I have a question about booking ${nextTrip.id}.`)}
                     target="_blank"
                     rel="noreferrer noopener"
                     className="inline-flex h-11 items-center rounded-full border border-forest/20 px-5 text-[13.5px] font-medium text-forest transition-colors hover:bg-sage"

@@ -7,7 +7,7 @@ import { ArrowRight, CalendarDays, Check, Clock3, MapPin } from 'lucide-react'
 import { DataBadge } from '@/components/site/data-badge'
 import { EnquiryForm } from '@/components/site/enquiry-form'
 import { PackageCard } from '@/components/site/package-card'
-import { getDestination, getPackages } from '@/lib/api/travel-os'
+import { getDestination, getPackages } from '@/lib/api/travelz'
 
 type PageProps = { params: Promise<{ slug: string }> }
 

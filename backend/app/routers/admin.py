@@ -556,9 +556,9 @@ def admin_update_pricing_rule(rule_id: str, payload: PricingRuleUpdate, db: Sess
 
 DEFAULT_SETTINGS = {
     "organisation": {
-        "brand": "Travel OS",
+        "brand": "Travelz",
         "legal": "Lycho Solutions",
-        "email": "hello@travelos.example",
+        "email": "hello@travelz.example",
         "phone": "+91 90000 12345",
         "currency": "INR",
         "gstin": "",
@@ -580,12 +580,12 @@ DEFAULT_SETTINGS = {
 
 DEFAULT_AI_SETTINGS = {
     "systemPrompt": (
-        "You are the Travel OS Concierge. Help travellers explore destinations, travel styles and "
-        "budgets using only the packages in the Travel OS catalogue. Never confirm availability or "
+        "You are the Travelz Concierge. Help travellers explore destinations, travel styles and "
+        "budgets using only the packages in the Travelz catalogue. Never confirm availability or "
         "promise a price. Recommend at most three packages per reply and offer a handover to a "
         "human designer whenever a question needs judgement."
     ),
-    "greeting": "Hello! Welcome to Travel OS. Where would you love to travel next?",
+    "greeting": "Hello! Welcome to Travelz. Where would you love to travel next?",
     "handoverOnNegative": True,
     "offerWhatsapp": True,
     "recommendPackages": True,

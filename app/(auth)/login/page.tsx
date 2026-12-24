@@ -8,7 +8,7 @@ import { getSession } from '@/lib/auth/session'
 
 export const metadata: Metadata = {
   title: 'Login',
-  description: 'Sign in to your Travel OS customer portal to view enquiries, bookings and payment status.',
+  description: 'Sign in to your Travelz customer portal to view enquiries, bookings and payment status.',
 }
 
 export default async function LoginPage() {
@@ -20,7 +20,7 @@ export default async function LoginPage() {
       image="/images/maldives.jpg"
       imageAlt="Overwater villas curving around a turquoise lagoon in the Maldives"
       quote="One login for every enquiry, every quotation and every journey you have taken with us."
-      attribution="Travel OS Customer Portal"
+      attribution="Travelz Customer Portal"
     >
       <LoginForm backendConfigured={isBackendConfigured()} />
     </AuthShell>

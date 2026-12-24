@@ -8,7 +8,7 @@ import { Reveal } from '@/components/site/reveal'
 export const metadata: Metadata = {
   title: 'About Us',
   description:
-    'Travel OS is a product by Lycho Solutions — an AI-powered travel agency and travel management platform built for thoughtful, transparent holiday planning.',
+    'Travelz is a product by Lycho Solutions — an AI-powered travel agency and travel management platform built for thoughtful, transparent holiday planning.',
 }
 
 const principles = [
@@ -37,13 +37,13 @@ export default function AboutPage() {
           <div>
             <p className="eyebrow text-forest">
               <span aria-hidden="true" className="h-px w-8 bg-forest/40" />
-              About Travel OS
+              About Travelz
             </p>
             <h1 className="display mt-6 text-[clamp(2.6rem,5.6vw,4.6rem)] text-deep">
               We are building a <span className="italic text-forest">better way</span> to plan travel.
             </h1>
             <p className="mt-7 max-w-xl text-[15.5px] leading-[1.8] text-charcoal/85">
-              Travel OS is an AI-powered travel agency and travel management platform developed by Lycho
+              Travelz is an AI-powered travel agency and travel management platform developed by Lycho
               Solutions. It brings intelligent trip guidance together with experienced human designers, so
               planning a holiday feels less like research and more like anticipation.
             </p>
@@ -141,7 +141,7 @@ export default function AboutPage() {
           <Reveal delay={120}>
             <div className="space-y-8">
               <div className="border-t border-border pt-6">
-                <h3 className="font-serif text-[1.5rem] tracking-tight text-deep">Travel OS Concierge</h3>
+                <h3 className="font-serif text-[1.5rem] tracking-tight text-deep">Travelz Concierge</h3>
                 <p className="mt-2 text-[14.5px] leading-relaxed text-muted-foreground">
                   A planning assistant that helps travellers narrow destinations, styles and budgets before a
                   designer takes over. It is designed to recommend, never to pressure — and it hands over to a
@@ -160,7 +160,7 @@ export default function AboutPage() {
                   Built by Lycho Solutions
                 </h3>
                 <p className="mt-2 text-[14.5px] leading-relaxed text-muted-foreground">
-                  Lycho Solutions designs and develops software products. Travel OS is its travel platform —
+                  Lycho Solutions designs and develops software products. Travelz is its travel platform —
                   engineered in-house, informed by the realities of how Indian travellers actually plan trips.
                 </p>
               </div>
@@ -181,7 +181,7 @@ export default function AboutPage() {
               you board the flight.”
             </blockquote>
             <p className="mt-6 text-[13px] font-semibold tracking-[0.16em] text-cream/55 uppercase">
-              The Travel OS team · Lycho Solutions
+              The Travelz team · Lycho Solutions
             </p>
           </div>
         </Reveal>

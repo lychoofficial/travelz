@@ -162,7 +162,7 @@ export function LoginForm({ backendConfigured }: { backendConfigured: boolean })
           </p>
           <p className="mt-2 text-[13px] leading-relaxed text-[#6d5a24]">
             {demoNotice ??
-              'The Travel OS API is not connected, so live sign-in is unavailable. You can explore the customer portal with clearly-labelled demo data — no real account is created.'}
+              'The Travelz API is not connected, so live sign-in is unavailable. You can explore the customer portal with clearly-labelled demo data — no real account is created.'}
           </p>
           <button
             type="button"
@@ -181,7 +181,7 @@ export function LoginForm({ backendConfigured }: { backendConfigured: boolean })
       )}
 
       <p className="mt-7 text-[13.5px] text-muted-foreground">
-        New to Travel OS?{' '}
+        New to Travelz?{' '}
         <Link href="/register" className="font-semibold text-forest underline-offset-4 hover:underline">
           Create an account
         </Link>

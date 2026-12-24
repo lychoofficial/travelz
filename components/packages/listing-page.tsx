@@ -2,7 +2,7 @@ import Link from 'next/link'
 
 import { PackageExplorer, type ExplorerFilters } from '@/components/packages/package-explorer'
 import { DataBadge } from '@/components/site/data-badge'
-import { getDestinations, getPackages } from '@/lib/api/travel-os'
+import { getDestinations, getPackages } from '@/lib/api/travelz'
 import { cn } from '@/lib/utils'
 
 type SearchParams = Record<string, string | string[] | undefined>

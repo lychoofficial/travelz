@@ -20,7 +20,7 @@ const manrope = Manrope({
 })
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? 'https://travelos.vercel.app'),
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? 'https://travelz.vercel.app'),
   title: {
     default: siteConfig.name,
     template: `%s · ${siteConfig.name}`,
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     'international packages',
     'Kerala package',
     'Kashmir package',
-    'Travel OS',
+    'Travelz',
   ],
   openGraph: {
     type: 'website',

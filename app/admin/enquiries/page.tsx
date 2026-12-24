@@ -20,7 +20,7 @@ export default async function AdminEnquiriesPage({
       <PageHeader
         source={source}
         title="Enquiries"
-        description="Every request from the website, the Travel OS Concierge and WhatsApp. Open an enquiry to triage it, assign an owner and record a follow-up."
+        description="Every request from the website, the Travelz Concierge and WhatsApp. Open an enquiry to triage it, assign an owner and record a follow-up."
       />
       <EnquiriesManager initialEnquiries={enquiries} initialQuery={q ?? ''} />
     </>

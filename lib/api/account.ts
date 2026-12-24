@@ -37,7 +37,7 @@ export type AccountData = {
 export async function getAccountData(session: Session): Promise<AccountData> {
   if (session.mode === 'demo') {
     if (isBackendConfigured()) {
-      throw new Error('Demo sessions are disabled while the Travel OS API is connected.')
+      throw new Error('Demo sessions are disabled while the Travelz API is connected.')
     }
     return {
       source: 'demo',

@@ -5,7 +5,7 @@ import { PackagesListing } from '@/components/packages/listing-page'
 export const metadata: Metadata = {
   title: 'Domestic Packages',
   description:
-    'Discover Travel OS domestic holiday packages across India — Kerala backwaters, Kashmir valleys, Rajasthan heritage trails, Goa beaches and the Nilgiris.',
+    'Discover Travelz domestic holiday packages across India — Kerala backwaters, Kashmir valleys, Rajasthan heritage trails, Goa beaches and the Nilgiris.',
 }
 
 export default async function DomesticPackagesPage({

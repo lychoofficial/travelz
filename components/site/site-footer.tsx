@@ -97,7 +97,7 @@ export function SiteFooter() {
 
         <div className="mt-14 border-t border-cream/12 pt-7">
           <div className="flex flex-col gap-4 text-[12.5px] text-cream/55 md:flex-row md:items-center md:justify-between">
-            <p>© 2026 Travel OS. Developed by Lycho Solutions.</p>
+            <p>© 2026 Travelz. Developed by Lycho Solutions.</p>
             <nav aria-label="Legal" className="flex flex-wrap items-center gap-x-6 gap-y-2">
               {legalLinks.map((link) => (
                 <Link key={link.href} href={link.href} className="transition-colors hover:text-lime">

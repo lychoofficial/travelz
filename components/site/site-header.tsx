@@ -192,7 +192,7 @@ export function SiteHeader() {
               Login
             </Link>
             <p className="pt-2 text-center text-[11px] tracking-wide text-muted-foreground">
-              Travel OS
+              Travelz
             </p>
           </div>
         </div>
